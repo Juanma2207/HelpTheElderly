@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Help the Elderly</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f5f5f5;
+      color: #333;
+    }
+    h1, h2, h3 {
+      color: #004080;
+    }
+    nav {
+      margin-bottom: 20px;
+      background: #004080;
+      padding: 10px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      display: none;
+      padding: 15px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin-top: 10px;
+    }
+    table {
+      margin: 15px 0;
+      border-collapse: collapse;
+      width: 90%;
+      background: #fff;
+    }
+    th {
+      background: #004080;
+      color: white;
+    }
+    td, th {
+      padding: 8px;
+      text-align: center;
+      border: 1px solid #ccc;
+    }
+    p {
+      max-width: 800px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <center>
+  <h1>Help the Elderly</h1>
+  </center>
+  <h2>Transporte Paysandú</h2>
+
+  <nav>
+    <a href="#" onclick="mostrar('inicio')">Inicio</a> |
+    <a href="#" onclick="mostrar('horarios')">Horarios</a> |
+    <a href="#" onclick="mostrar('empresa')">Información de la empresa</a> |
+    <a href="#" onclick="mostrar('transportes')">Tipos de transportes</a>
+  </nav>
+
+  <!-- SECCIÓN INICIO -->
+  <section id="inicio">
+    <h2>Introducción</h2>
+    <p>
+      En Paysandú, observamos que hay problemas para las personas mayores de edad 
+      al transportarse en vehículos públicos (ómnibus de la empresa Copay).
+    </p>
+  </section>
+
+  <!-- SECCIÓN HORARIOS -->
+  <section id="horarios">
+    <h2>🚌 Horario de Ómnibus – Paysandú ⇄ Montevideo</h2>
+
+    <h3>➡️ Ida (Paysandú → Montevideo)</h3>
+    <table>
+      <tr><th>Día</th><th>Salida</th><th>Llegada / Observaciones</th></tr>
+      <tr><td>Lunes a Viernes</td><td>06:30</td><td>Paradas en X, Y → Llega 08:30</td></tr>
+      <tr><td>Lunes a Viernes</td><td>13:00</td><td>Parada en X → Llega 15:00</td></tr>
+      <tr><td>Lunes a Viernes</td><td>18:00</td><td>Servicio directo → Llega 19:45</td></tr>
+      <tr><td>Sábados y Domingos</td><td>08:00</td><td>Paradas en X, Y → Llega 10:00</td></tr>
+      <tr><td>Sábados y Domingos</td><td>16:00</td><td>Servicio directo → Llega 17:30</td></tr>
+      <tr><td>Viernes y Sábados (Nocturno)</td><td>23:30</td><td>Directo → Llega 01:30</td></tr>
+    </table>
+
+    <h3>⬅️ Vuelta (Montevideo → Paysandú)</h3>
+    <table>
+      <tr><th>Salida</th><th>Llegada</th><th>Observaciones</th></tr>
+      <tr><td>10:00</td><td>11:30</td><td>-</td></tr>
+      <tr><td>16:30</td><td>18:30</td><td>-</td></tr>
+      <tr><td>21:00</td><td>22:45</td><td>-</td></tr>
+      <tr><td>02:00</td><td>03:45</td><td>Solo nocturno</td></tr>
+    </table>
+
+    <h3>Empresas:</h3>
+    <ul>
+      <li>Línea Azul (días hábiles)</li>
+      <li>RutaExpress (fines de semana)</li>
+      <li>NocheBus (servicio nocturno)</li>
+    </ul>
+  </section>
+
+  <!-- SECCIÓN EMPRESA -->
+  <section id="empresa">
+    <h2>Información de la empresa de transporte público</h2>
+    <p>
+      Esta iniciativa, cuyo nombre se traduce como "Ayudar a las personas mayores", busca resolver los desafíos del transporte público para las personas mayores en Paysandú.
+    </p>
+    <p>
+      El objetivo general es proporcionar una solución eficaz y de fácil comprensión para que las personas mayores accedan a información completa sobre los servicios de Copay.
+    </p>
+    <p>
+      Los objetivos específicos incluyen identificar dificultades, brindar información clara sobre rutas y horarios, informar sobre tiempos aproximados de llegada/salida.
+    </p>
+    <p>
+      El proyecto fue desarrollado por Juan Matías Martínez e Ignacio Damián, bajo la dirección de la docente Catherine Biancha (UTU Paysandú).
+    </p>
+  </section>
+
+  <!-- SECCIÓN TRANSPORTES -->
+  <section id="transportes">
+    <h2>Tipos de transportes</h2>
+    <h3>1. Ómnibus Urbanos</h3>
+    <p>Paradas estratégicas, rampas de acceso y asientos prioritarios.</p>
+
+    <h3>2. Microbuses para Rutas Cortas</h3>
+    <p>Recorridos más rápidos en calles estrechas y zonas residenciales.</p>
+
+    <h3>3. Transporte Especializado</h3>
+    <p>Unidades adaptadas para personas con movilidad reducida, con personal capacitado.</p>
+
+    <h3>4. Servicio de Ómnibus Express</h3>
+    <p>Conexión rápida sin paradas intermedias.</p>
+
+    <p>En Help the Elderly nos comprometemos a que cada viaje sea seguro, cómodo y humano.</p>
+  </section>
+
+  <script>
+    // Mostrar secciones según el botón del menú
+    function mostrar(id) {
+      // Oculta todas
+      document.querySelectorAll("section").forEach(sec => sec.style.display = "none");
+      // Muestra la elegida
+      document.getElementById(id).style.display = "block";
+    }
+    // Por defecto mostrar la sección de inicio
+    mostrar("inicio");
+  </script>
+</body>
+</html>
